@@ -43,16 +43,3 @@ I'm a Software Engineering student interested in **DevOps, Backend Development, 
 - Machine Learning
 - Cloud technologies
 
-## 📊 GitHub Stats
-
-![Sude's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sudeduz04&show_icons=true&theme=github_dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sudeduz04&layout=compact&theme=github_dark)
-
-## 🔥 GitHub Streak
-
-![GitHub Streak](https://streak-stats.demolab.com?user=sudeduz04&theme=github-dark-blue)
-
-## 👀 Profile Views
-
-![Profile Views](https://komarev.com/ghpvc/?username=sudeduz04&style=for-the-badge)
